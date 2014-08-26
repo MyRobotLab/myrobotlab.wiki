@@ -1,4 +1,4 @@
-# MyRobotLab CookBook
+# MyRobotLab CookBook ![borg](http://www.thecottoncupboard.com/online/images/AVL1906-329.jpg)
 
 ## Table Of Contents
 
