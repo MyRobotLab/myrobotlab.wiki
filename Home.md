@@ -10,9 +10,9 @@
 
 ### System Architecture
 
-1. Runtime
+1. [Runtime](http://myrobotlab.org/service/runtime)
 2. Services
-3. GUI
+3. [GUIService](http://myrobotlab.org/service/guiservice)
 4. Message passing
 5.  Internal Routing
 6. Intra-Process Routing
