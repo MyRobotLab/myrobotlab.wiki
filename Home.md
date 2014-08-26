@@ -21,15 +21,15 @@
 
 ### I do not have hardware
 
-1.  Speech
-2. Voice Recognition
+1. [Speech](http://myrobotlab.org/service/speech)
+2. [Sphinx](http://myrobotlab.org/service/sphinx) Voice Recognition
 
 ### I have hardware
 
-1. Arduino
-2. Servos
-3. InMoov
-4. OculusRift
+1. [Arduino](http://myrobotlab.org/service/arduino)
+2. [Servos](http://myrobotlab.org/service/servo)
+3. [InMoov](http://myrobotlab.org/service/inmoov)
+4. [OculusRift](http://myrobotlab.org/service/oculusrift)
 
 ### Appendix
 
