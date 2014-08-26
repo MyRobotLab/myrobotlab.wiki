@@ -1,6 +1,8 @@
 # MyRobotLab CookBook
 
-Where to start
+Where to start ?
+
+How to download and start.
 
 ## I do not have hardware
 * Speech
