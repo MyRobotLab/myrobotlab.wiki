@@ -3,8 +3,8 @@
 ## Table Of Contents
 
 1.  Where to start ?
-    a. How to download and start.
-    b. How to set up eclipse for development
+a. How to download and start.
+b. How to set up eclipse for development
     c. How to build from source
 2. System Architecture
     a. Runtime
