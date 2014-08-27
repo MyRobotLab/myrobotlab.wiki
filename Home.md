@@ -13,8 +13,9 @@
 1. [Runtime](http://myrobotlab.org/service/runtime)
 2. Services
 3. [GUIService](http://myrobotlab.org/service/guiservice)
+4. [Python Service](http://www.myrobotlab.org/service/python)
 4. Message passing
-5.  Internal Routing
+5. Internal Routing
 6. Intra-Process Routing
 
 ##. Tutorials
