@@ -21,8 +21,9 @@
 
 ### I do not have hardware
 
-1. [Speech](http://myrobotlab.org/service/speech)
+1. [Speech](http://myrobotlab.org/service/speech) Text to Speech
 2. [Sphinx](http://myrobotlab.org/service/sphinx) Voice Recognition
+3. [OpenCV](http://www.myrobotlab.org/service/opencv) Computer Vision
 
 ### I have hardware
 
@@ -30,6 +31,7 @@
 2. [Servos](http://myrobotlab.org/service/servo)
 3. [InMoov](http://myrobotlab.org/service/inmoov)
 4. [OculusRift](http://myrobotlab.org/service/oculusrift)
+
 
 ### Appendix
 
