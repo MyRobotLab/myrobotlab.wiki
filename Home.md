@@ -22,18 +22,23 @@
 ##. Tutorials
 
 ### I do not have hardware
+The following services will work with a typical modern computer and no additional hardware is required.
 
-1. [Speech](http://myrobotlab.org/service/speech) Text to Speech
-2. [Sphinx](http://myrobotlab.org/service/sphinx) Voice Recognition
-3. [OpenCV](http://www.myrobotlab.org/service/opencv) Computer Vision
+* [Clock](http://myrobotlab.org/service/clock)
+* [Speech](http://myrobotlab.org/service/speech) Text to Speech
+* [Sphinx](http://myrobotlab.org/service/sphinx) Voice Recognition
+* [OpenCV](http://www.myrobotlab.org/service/opencv) Computer Vision
+* [AudioFile](http://www.myrobotlab.org/service/audiofile) Sound/Music File Player
+* [AudioCapture](http://www.myrobotlab.org/service/audiocapture) 
+* [Cron](http://myrobotlab.org/service/cron) Schedule Events with Cron Syntax
 
 ### I have hardware
 
-1. [Arduino](http://myrobotlab.org/service/arduino)
-2. [Servos](http://myrobotlab.org/service/servo)
-3. [InMoov](http://myrobotlab.org/service/inmoov)
-4. [OculusRift](http://myrobotlab.org/service/oculusrift)
-5. [OpenNI](http://myrobotlab.org/service/openni)Microsoft Kinect
+* [Arduino](http://myrobotlab.org/service/arduino)
+* [Servos](http://myrobotlab.org/service/servo)
+* [InMoov](http://myrobotlab.org/service/inmoov)
+* [OculusRift](http://myrobotlab.org/service/oculusrift)
+* [OpenNI](http://myrobotlab.org/service/openni)Microsoft Kinect
 
 ### Appendix
 
