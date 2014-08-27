@@ -14,7 +14,7 @@
 2. Services
 3. Peers
 4. [GUIService](http://myrobotlab.org/service/guiservice)
-5. [Python Service](http://www.myrobotlab.org/service/python)
+5. [Python Service](http://myrobotlab.org/service/python)
 6. Message passing
 7. Internal Routing
 8. Intra-Process Routing
@@ -27,9 +27,9 @@ The following services will work with a typical modern computer and no additiona
 * [Clock](http://myrobotlab.org/service/clock)
 * [Speech](http://myrobotlab.org/service/speech) Text to Speech
 * [Sphinx](http://myrobotlab.org/service/sphinx) Voice Recognition
-* [OpenCV](http://www.myrobotlab.org/service/opencv) Computer Vision
-* [AudioFile](http://www.myrobotlab.org/service/audiofile) Sound/Music File Player
-* [AudioCapture](http://www.myrobotlab.org/service/audiocapture) 
+* [OpenCV](http://myrobotlab.org/service/opencv) Computer Vision
+* [AudioFile](http://myrobotlab.org/service/audiofile) Sound/Music File Player
+* [AudioCapture](http://myrobotlab.org/service/audiocapture) 
 * [Cron](http://myrobotlab.org/service/cron) Schedule Events with Cron Syntax
 
 ### I have hardware
@@ -43,4 +43,4 @@ The following services will work with a typical modern computer and no additiona
 ### Appendix
 
 1. Troubleshooting
-2. [Services Reference](http://www.myrobotlab.org/services)
+2. [Services Reference](http://myrobotlab.org/matrix.php)
