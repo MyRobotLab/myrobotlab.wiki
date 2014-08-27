@@ -37,4 +37,4 @@
 ### Appendix
 
 1. Troubleshooting
-2. Services Reference
+2. [Services Reference](http://www.myrobotlab.org/services)
