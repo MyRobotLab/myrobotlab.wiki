@@ -44,3 +44,6 @@ The following services will work with a typical modern computer and no additiona
 
 1. Troubleshooting
 2. [Services Reference](http://myrobotlab.org/matrix.php)
+3. Working with Git
+ * Basics
+ * [How to merge in Eclipse](https://www.youtube.com/watch?v=KfeqnernMmE)
