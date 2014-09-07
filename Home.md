@@ -46,4 +46,5 @@ The following services will work with a typical modern computer and no additiona
 2. [Services Reference](http://myrobotlab.org/matrix.php)
 3. Working with Git
  * Basics
+ * [20 essential tips for git and github users](http://www.javaworld.com/article/2113465/developer-tools-ideit-smart-20-essential-tips-for-/developer-tools-ide/git-smart-20-essential-tips-for-git-and-github-users.html)
  * [How to merge in Eclipse](https://www.youtube.com/watch?v=KfeqnernMmE)
