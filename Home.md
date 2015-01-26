@@ -7,6 +7,7 @@
 1. How to download and start.
 2. How to set up eclipse for development
 3. How to build from source
+4. Sending a NoWorky!
 
 ### System Architecture
 
@@ -15,9 +16,8 @@
 3. Peers
 4. [GUIService](http://myrobotlab.org/service/guiservice)
 5. [Python Service](http://myrobotlab.org/service/python)
-6. Message passing
-7. Internal Routing
-8. Intra-Process Routing
+6. Add Listener and registering callbacks
+7. Remote Adapter and Distributed MRL
 
 ##. Tutorials
 
@@ -39,6 +39,9 @@ The following services will work with a typical modern computer and no additiona
 * [InMoov](http://myrobotlab.org/service/inmoov)
 * [OculusRift](http://myrobotlab.org/service/oculusrift)
 * [OpenNI](http://myrobotlab.org/service/openni)Microsoft Kinect
+* [OpenCV](http://myrobotlab.org/service/opencv)Web Cam or other Video source
+* [LeapMotion](http://myrobotlab.org/service/leapmotion2)Leap Motion
+* [Joystick](http://myrobotlab.org/service/joystick)Joysticks PS3/XBox/Other
 
 ### Appendix
 
