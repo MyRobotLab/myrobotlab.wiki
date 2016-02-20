@@ -1,4 +1,4 @@
-# MyRobotLab CookBook ![borg](http://www.thecottoncupboard.com/online/images/AVL1906-329.jpg)
+# MyRobotLab CookBook ![borg](http://png.clipart.me/graphics/thumbs/116/pattern-with-ants_116361877.jpg)
 
 ## Table Of Contents
 
