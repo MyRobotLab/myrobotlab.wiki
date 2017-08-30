@@ -32,6 +32,8 @@ The following services will work with a typical modern computer and no additiona
 * [AudioCapture](http://myrobotlab.org/service/audiocapture) 
 * [Cron](http://myrobotlab.org/service/cron) Schedule Events with Cron Syntax
 * [ProgramAB](http://myrobotlab.org/service/programab) AIML 2.0 chat bot based on ProgramAB
+* [VirtualArduino](http://myrobotlab.org/service/virtualarduino) Virtual arduino Emulator
+* [VirtualInmoov] Using virtual arduino and vinmoovscripts to simulate an inmoov and test scripts and more
 
 ### I have hardware
 
