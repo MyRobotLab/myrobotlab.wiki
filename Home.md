@@ -4,7 +4,7 @@
 
 ### Where to start ?
 
-1. How to download and start.
+1. [How to download and start](https://github.com/MyRobotLab/myrobotlab/wiki/1.-How-to-download-and-start.)
 2. How to set up eclipse for development
 3. How to build from source
 4. Sending a NoWorky!
