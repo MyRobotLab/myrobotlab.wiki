@@ -10,11 +10,11 @@ Reboot your computer to be sure everything is clean and ok.
 
 ## STEP 3
 
-**Oracle Java version:**
+**Oracle Java (LTS) version:**
 
-Download from https://www.oracle.com/nl/java/technologies/javase/jdk11-archive-downloads.html
+Download from https://www.oracle.com/java/technologies/downloads/#jdk21-windows
 
-`jdk-11.0.21_windows-x64_bin.exe`
+`jdk-21_windows-x64_bin.exe`
 
 **Alternative Free JAVA (LTS) version:**
 
@@ -27,7 +27,7 @@ And install it..
 * If you have installed the **Oracle Java** version:
   execute this in the **Administrator Command Prompt**:
 
-  `setx PATH "C:\Program Files\Java\jdk-11\bin;%PATH%"`
+  `setx PATH "C:\Program Files\Java\jdk-21\bin;%PATH%"`
 
 * If you have installed the **Alternative Free JAVA** version: nothing to do, PATH environment variabele has already been set by the installer
 
@@ -43,11 +43,11 @@ java --version
 
 * If you have installed the **Oracle Java** version, you should see this:
 
-    `java 11.0.21 2023-10-17 LTS`
+    `java 21.0.3 2024-04-16 LTS`
 
-    `Java(TM) SE Runtime Environment 18.9 (build 11.0.21+9-LTS-193)`
+    `Java(TM) SE Runtime Environment (build 21.0.3+7-LTS-152)`
 
-    `Java HotSpot(TM) 64-Bit Server VM 18.9 (build 11.0.21+9-LTS-193, mixed mode)`
+    `Java HotSpot(TM) 64-Bit Server VM (build 21.0.3+7-LTS-152, mixed mode, sharing)`
 
 * If you have installed the Alternative Free JAVA version, you should see this:
 
