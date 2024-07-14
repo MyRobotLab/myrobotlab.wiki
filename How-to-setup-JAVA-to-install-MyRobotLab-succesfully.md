@@ -27,7 +27,7 @@ And install it..
 * If you have installed the **Oracle Java** version:
   execute this in the **Administrator Command Prompt**:
 
-  setx PATH "C:\Program Files\Java\jdk-11\bin;%PATH%"
+  `setx PATH "C:\Program Files\Java\jdk-11\bin;%PATH%"`
 
 * If you have installed the **Alternative Free JAVA** version: nothing to do, PATH environment variabele has already been set by the installer
 
