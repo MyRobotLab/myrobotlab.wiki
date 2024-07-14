@@ -31,7 +31,7 @@ And install it..
 
 * If you have installed the **Alternative Free JAVA** version: nothing to do, PATH environment variabele has already been set by the installer
 
-**Note:** You can also add this additional environment variable manually by opening the Windows Configuration tool and searching for Environment Variables,
+**Note:** You can also add this additional environment variable manually by opening the **Windows Configuration tool** and searching for `Environment Variables`,
 you can then delete any old JAVA variables and add the new ones at the top.
 
 Reboot your computer again
