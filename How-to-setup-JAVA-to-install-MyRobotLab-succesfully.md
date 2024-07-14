@@ -81,4 +81,3 @@ Execute this in the Command Prompt:
 
 After the installation is complete (which may take a while), the **Chrome browser** will be launched and the MRL dashboard will appear.
 If no further errors are reported at the top right of the MRL dashboard, you can start with MRL!
-
