@@ -16,7 +16,7 @@ Download from https://www.oracle.com/nl/java/technologies/javase/jdk11-archive-d
 
 `jdk-11.0.21_windows-x64_bin.exe`
 
-**Alternative Free JAVA version:**
+**Alternative Free JAVA (LTS) version:**
 
 Download from https://adoptium.net/temurin/releases/?os=windows&arch=x64&package=jre  
 
